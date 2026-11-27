@@ -1,0 +1,9 @@
+[
+  {"cargo": "  estagiario de dados ", "empresa": "Empresa A", "modalidade": "remoto", "salario": 1800.0},
+  {"cargo": "ESTAGIARIO DE DADOS", "empresa": "Empresa A", "modalidade": "REMOTO", "salario": 1800.0},
+  {"cargo": "Estagiario de Dados", "empresa": "Empresa E", "modalidade": "Hibrido", "salario": 2000.0},
+  {"cargo": "Analista de Dados Junior", "empresa": "  empresa b  ", "modalidade": "Remoto ", "salario": 4200.0},
+  {"cargo": "analista de dados junior", "empresa": "Empresa D", "modalidade": "  remoto", "salario": null},
+  {"cargo": "Analista de Dados Junior", "empresa": "Empresa F", "modalidade": "Remoto", "salario": 4800.0},
+  {"cargo": "", "empresa": "Empresa Sem Cargo", "modalidade": "Hibrido", "salario": 2000.0}
+]
